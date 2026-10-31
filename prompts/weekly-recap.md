@@ -8,7 +8,8 @@ Prepend [`_shared.md`](_shared.md).
    If a call returned every match (`displayResultsCount == totalMatchingCount`), move FAVORITES/ACTIVE
    listings in that area that appear in neither its results (by zpid, or by building/address for `group`
    results) to GONE with note `not listed as of <date>`. If truncated, skip that area.
-4. Log new listings (`seen` doc) and write a new `watchlist` snapshot.
+4. Log new listings (`seen` doc), add the new ACTIVE ones to the board (see Board writes), and write a new
+   `watchlist` snapshot including the board's statuses.
 5. `create_file` `Weekly recap YYYY-MM-DD` (`text/markdown`), numbered once across the doc:
    - **★ Favorites** — status, price changes, next step
    - **Top 5 on the watchlist** — with recommended action
@@ -17,4 +18,4 @@ Prepend [`_shared.md`](_shared.md).
    - **Price drops** — fits from D
    - **Criteria check** — too tight or loose given supply? Suggest tweaks (don't apply)
    - **Plan for the coming week** — countdown to the move-in window and what to do
-6. Report: five-line summary using the doc's numbers, plus the doc link.
+6. Report: five-line summary using the doc's numbers, plus the doc link and the board link.

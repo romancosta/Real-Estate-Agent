@@ -30,9 +30,18 @@ MULTIPOLYGON(((<lon lat>, ...)), ((<lon lat>, ...)))
 - Lease: <N>+ months
 - Move-in window: <start> – <end>
 
+## Hard excludes
+- <deal-breakers that always EXCLUDE, e.g. specific buildings, ground floor, no parking>
+
+## View
+- <bonus points for e.g. water/skyline views when the listing text supports it>
+
 ## Scoring (0–100, cap at 100)
 - Bedrooms / layout, price incl. required fees, size, laundry, baths, zone bonus
 - "Strong match" = score >= 70
+
+## Learning loop
+- Each report adds `Skipped N: <reasons>` so recurring rejections can be turned into criteria tweaks; the weekly recap uses them in its Criteria check.
 
 ## Notes / preferences
 - <free text the agent should weigh>
