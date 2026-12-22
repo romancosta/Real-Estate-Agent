@@ -1,54 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="696" height="878" font-family="Helvetica,Arial,sans-serif"><rect width="696" height="878" fill="#fff"/>
-<text x="40" y="28" font-size="18" font-weight="bold">17 SW 11th Ct — Estimated Floor Plan (v3)</text>
-<text x="40" y="48" font-size="11" fill="#555">BACK YARD ↑ · street/front at bottom (left/right as you walk in) · white gaps = openings</text>
-<rect x="40" y="518" width="168" height="280" fill="#e3e6ea" stroke="#333" stroke-width="2.5"/>
-<text x="124.0" y="652.0" font-size="11" font-weight="bold" text-anchor="middle">Garage</text><text x="124.0" y="666.0" font-size="10" text-anchor="middle" fill="#444">12′×20′ · ~240 sf</text>
-<rect x="40" y="434" width="168" height="84" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="124.0" y="470.0" font-size="11" font-weight="bold" text-anchor="middle">Laundry</text><text x="124.0" y="484.0" font-size="10" text-anchor="middle" fill="#444">12′×6′ · ~72 sf</text>
-<rect x="40" y="266" width="168" height="168" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="124.0" y="344.0" font-size="11" font-weight="bold" text-anchor="middle">Kitchen</text><text x="124.0" y="358.0" font-size="10" text-anchor="middle" fill="#444">12′×12′ · ~144 sf</text>
-<rect x="40" y="70" width="168" height="196" fill="#e3e6ea" stroke="#333" stroke-width="2.5"/>
-<text x="124.0" y="162.0" font-size="11" font-weight="bold" text-anchor="middle">Patio</text><text x="124.0" y="176.0" font-size="10" text-anchor="middle" fill="#444">12′×14′ · ~168 sf</text>
-<rect x="208" y="644" width="252" height="154" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="334.0" y="715.0" font-size="11" font-weight="bold" text-anchor="middle">Sunroom</text><text x="334.0" y="729.0" font-size="10" text-anchor="middle" fill="#444">18′×11′ · ~198 sf</text>
-<rect x="208" y="434" width="196" height="210" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="306.0" y="533.0" font-size="11" font-weight="bold" text-anchor="middle">Sitting Room</text><text x="306.0" y="547.0" font-size="10" text-anchor="middle" fill="#444">14′×15′ · ~210 sf</text>
-<rect x="404" y="434" width="56" height="210" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="432.0" y="533.0" font-size="9" font-weight="bold" text-anchor="middle">Hall</text><text x="432.0" y="547.0" font-size="8" text-anchor="middle" fill="#444">4′×15′ · ~60 sf</text>
-<rect x="208" y="266" width="196" height="168" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="306.0" y="344.0" font-size="11" font-weight="bold" text-anchor="middle">Dining / Bar</text><text x="306.0" y="358.0" font-size="10" text-anchor="middle" fill="#444">14′×12′ · ~168 sf</text>
-<rect x="404" y="266" width="56" height="168" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="432.0" y="344.0" font-size="9" font-weight="bold" text-anchor="middle">Hall</text><text x="432.0" y="358.0" font-size="8" text-anchor="middle" fill="#444">4′×12′ · ~48 sf</text>
-<rect x="208" y="70" width="252" height="196" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="334.0" y="162.0" font-size="11" font-weight="bold" text-anchor="middle">TV Room</text><text x="334.0" y="176.0" font-size="10" text-anchor="middle" fill="#444">18′×14′ · ~252 sf</text>
-<rect x="460" y="630" width="196" height="168" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="558.0" y="708.0" font-size="11" font-weight="bold" text-anchor="middle">Bedroom 2</text><text x="558.0" y="722.0" font-size="10" text-anchor="middle" fill="#444">14′×12′ · ~168 sf</text>
-<rect x="460" y="560" width="196" height="70" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="558.0" y="589.0" font-size="11" font-weight="bold" text-anchor="middle">Hall Bath</text><text x="558.0" y="603.0" font-size="10" text-anchor="middle" fill="#444">14′×5′ · ~70 sf</text>
-<rect x="460" y="434" width="196" height="126" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="558.0" y="491.0" font-size="11" font-weight="bold" text-anchor="middle">Bedroom 3</text><text x="558.0" y="505.0" font-size="10" text-anchor="middle" fill="#444">14′×9′ · ~126 sf</text>
-<rect x="460" y="266" width="84" height="168" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="502.0" y="344.0" font-size="9" font-weight="bold" text-anchor="middle">WIC</text><text x="502.0" y="358.0" font-size="8" text-anchor="middle" fill="#444">6′×12′ · ~72 sf</text>
-<rect x="544" y="266" width="112" height="168" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="600.0" y="344.0" font-size="9" font-weight="bold" text-anchor="middle">Primary Bath</text><text x="600.0" y="358.0" font-size="8" text-anchor="middle" fill="#444">8′×12′ · ~96 sf</text>
-<rect x="460" y="70" width="196" height="196" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
-<text x="558.0" y="162.0" font-size="11" font-weight="bold" text-anchor="middle">Primary Bedroom</text><text x="558.0" y="176.0" font-size="10" text-anchor="middle" fill="#444">14′×14′ · ~196 sf</text>
-<line x1="306" y1="798" x2="362" y2="798" stroke="#fff" stroke-width="5"/>
-<line x1="264" y1="644" x2="348" y2="644" stroke="#fff" stroke-width="5"/>
-<line x1="404" y1="602" x2="404" y2="546" stroke="#fff" stroke-width="5"/>
-<line x1="460" y1="644" x2="460" y2="630" stroke="#fff" stroke-width="5"/>
-<line x1="460" y1="616" x2="460" y2="574" stroke="#fff" stroke-width="5"/>
-<line x1="460" y1="518" x2="460" y2="462" stroke="#fff" stroke-width="5"/>
-<line x1="96" y1="518" x2="152" y2="518" stroke="#fff" stroke-width="5"/>
-<line x1="82" y1="434" x2="152" y2="434" stroke="#fff" stroke-width="5"/>
-<line x1="208" y1="406" x2="208" y2="322" stroke="#fff" stroke-width="5"/>
-<line x1="236" y1="434" x2="376" y2="434" stroke="#fff" stroke-width="5"/>
-<line x1="236" y1="266" x2="376" y2="266" stroke="#fff" stroke-width="5"/>
-<line x1="208" y1="210" x2="208" y2="126" stroke="#fff" stroke-width="5"/>
-<line x1="460" y1="210" x2="460" y2="126" stroke="#fff" stroke-width="5"/>
-<line x1="502" y1="266" x2="530" y2="266" stroke="#fff" stroke-width="5"/>
-<line x1="544" y1="378" x2="544" y2="322" stroke="#fff" stroke-width="5"/>
-<line x1="572" y1="266" x2="628" y2="266" stroke="#fff" stroke-width="5"/>
-<line x1="432" y1="434" x2="432" y2="434" stroke="#fff" stroke-width="5"/>
-<text x="334" y="814" font-size="11" text-anchor="middle" fill="#b00">▲ Front door (street)</text>
-<text x="40" y="838" font-size="12" font-weight="bold">Est. living area: ~1,880 sf (listing: 1,867 sf) · 3 bed / 2 bath</text><text x="40" y="856" font-size="11" fill="#555">Not counted: garage ~240 sf, patio ~168 sf. Gray = non-living space.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="738" height="934" font-family="Helvetica,Arial,sans-serif"><rect width="738" height="934" fill="#fff"/>
+<text x="40" y="28" font-size="18" font-weight="bold">17 SW 11th Ct — Estimated Floor Plan (v4)</text>
+<text x="40" y="48" font-size="11" fill="#555">Fit to county sketch footprint (35′×56′) · BACK ↑ · street at bottom · white gaps = openings</text>
+<rect x="40" y="70" width="168" height="252" fill="#e3e6ea" stroke="#333" stroke-width="2.5"/>
+<text x="124.0" y="190.0" font-size="11" font-weight="bold" text-anchor="middle">Patio / Deck</text><text x="124.0" y="204.0" font-size="10" text-anchor="middle" fill="#444">12′×18′ · ~216 sf</text>
+<rect x="208" y="644" width="168" height="210" fill="#e3e6ea" stroke="#333" stroke-width="2.5"/>
+<text x="292.0" y="743.0" font-size="11" font-weight="bold" text-anchor="middle">Garage</text><text x="292.0" y="757.0" font-size="10" text-anchor="middle" fill="#444">12′×15′ · ~180 sf</text>
+<rect x="376" y="644" width="196" height="210" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
+<text x="474.0" y="743.0" font-size="11" font-weight="bold" text-anchor="middle">Sunroom</text><text x="474.0" y="757.0" font-size="10" text-anchor="middle" fill="#444">14′×15′ · ~210 sf</text>
+<rect x="572" y="644" width="126" height="210" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
+<text x="635.0" y="743.0" font-size="11" font-weight="bold" text-anchor="middle">Bedroom 2</text><text x="635.0" y="757.0" font-size="10" text-anchor="middle" fill="#444">9′×15′ · ~135 sf</text>
+<rect x="208" y="546" width="140" height="98" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
+<text x="278.0" y="589.0" font-size="11" font-weight="bold" text-anchor="middle">Laundry</text><text x="278.0" y="603.0" font-size="10" text-anchor="middle" fill="#444">10′×7′ · ~70 sf</text>
+<rect x="348" y="462" width="154" height="182" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
+<text x="425.0" y="547.0" font-size="11" font-weight="bold" text-anchor="middle">Sitting Room</text><text x="425.0" y="561.0" font-size="10" text-anchor="middle" fill="#444">11′×13′ · ~143 sf</text>
+<rect x="502" y="532" width="70" height="112" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
+<text x="537.0" y="582.0" font-size="9" font-weight="bold" text-anchor="middle">Hall Bath</text><text x="537.0" y="596.0" font-size="8" text-anchor="middle" fill="#444">5′×8′ · ~40 sf</text>
+<rect x="502" y="462" width="70" height="70" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
+<text x="537.0" y="491.0" font-size="9" font-weight="bold" text-anchor="middle">Hall</text><text x="537.0" y="505.0" font-size="8" text-anchor="middle" fill="#444">5′×5′ · ~25 sf</text>
+<rect x="572" y="490" width="126" height="154" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
+<text x="635.0" y="561.0" font-size="11" font-weight="bold" text-anchor="middle">Bedroom 3</text><text x="635.0" y="575.0" font-size="10" text-anchor="middle" fill="#444">9′×11′ · ~99 sf</text>
+<rect x="208" y="294" width="140" height="252" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
+<text x="278.0" y="414.0" font-size="11" font-weight="bold" text-anchor="middle">Kitchen</text><text x="278.0" y="428.0" font-size="10" text-anchor="middle" fill="#444">10′×18′ · ~180 sf</text>
+<rect x="348" y="294" width="154" height="168" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
+<text x="425.0" y="372.0" font-size="11" font-weight="bold" text-anchor="middle">Dining / Bar</text><text x="425.0" y="386.0" font-size="10" text-anchor="middle" fill="#444">11′×12′ · ~132 sf</text>
+<rect x="572" y="378" width="126" height="112" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
+<text x="635.0" y="428.0" font-size="11" font-weight="bold" text-anchor="middle">Primary Bath</text><text x="635.0" y="442.0" font-size="10" text-anchor="middle" fill="#444">9′×8′ · ~72 sf</text>
+<rect x="502" y="378" width="70" height="84" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
+<text x="537.0" y="414.0" font-size="9" font-weight="bold" text-anchor="middle">WIC</text><text x="537.0" y="428.0" font-size="8" text-anchor="middle" fill="#444">5′×6′ · ~30 sf</text>
+<rect x="502" y="182" width="196" height="196" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
+<text x="600.0" y="274.0" font-size="11" font-weight="bold" text-anchor="middle">Primary Bedroom</text><text x="600.0" y="288.0" font-size="10" text-anchor="middle" fill="#444">14′×14′ · ~196 sf</text>
+<rect x="208" y="70" width="294" height="224" fill="#f4efe6" stroke="#333" stroke-width="2.5"/>
+<text x="355.0" y="176.0" font-size="11" font-weight="bold" text-anchor="middle">TV Room</text><text x="355.0" y="190.0" font-size="10" text-anchor="middle" fill="#444">21′×16′ · ~336 sf</text>
+<rect x="502" y="70" width="196" height="112" fill="#e3e6ea" stroke="#333" stroke-width="2.5"/>
+<text x="600.0" y="120.0" font-size="11" font-weight="bold" text-anchor="middle">Porch</text><text x="600.0" y="134.0" font-size="10" text-anchor="middle" fill="#444">14′×8′ · ~112 sf</text>
+<line x1="446" y1="854" x2="502" y2="854" stroke="#fff" stroke-width="5"/>
+<line x1="390" y1="644" x2="474" y2="644" stroke="#fff" stroke-width="5"/>
+<line x1="502" y1="518" x2="502" y2="476" stroke="#fff" stroke-width="5"/>
+<line x1="516" y1="532" x2="558" y2="532" stroke="#fff" stroke-width="5"/>
+<line x1="572" y1="532" x2="572" y2="504" stroke="#fff" stroke-width="5"/>
+<line x1="572" y1="714" x2="572" y2="672" stroke="#fff" stroke-width="5"/>
+<line x1="250" y1="644" x2="306" y2="644" stroke="#fff" stroke-width="5"/>
+<line x1="250" y1="546" x2="306" y2="546" stroke="#fff" stroke-width="5"/>
+<line x1="348" y1="434" x2="348" y2="350" stroke="#fff" stroke-width="5"/>
+<line x1="376" y1="462" x2="488" y2="462" stroke="#fff" stroke-width="5"/>
+<line x1="376" y1="294" x2="474" y2="294" stroke="#fff" stroke-width="5"/>
+<line x1="208" y1="238" x2="208" y2="154" stroke="#fff" stroke-width="5"/>
+<line x1="502" y1="266" x2="502" y2="210" stroke="#fff" stroke-width="5"/>
+<line x1="600" y1="378" x2="656" y2="378" stroke="#fff" stroke-width="5"/>
+<line x1="572" y1="448" x2="572" y2="406" stroke="#fff" stroke-width="5"/>
+<line x1="572" y1="182" x2="628" y2="182" stroke="#fff" stroke-width="5"/>
+<text x="474" y="870" font-size="11" text-anchor="middle" fill="#b00">▲ Front door (street)</text>
+<text x="40" y="894" font-size="12" font-weight="bold">Living area in county footprint: ~1,668 sf · listing says 1,867 sf (likely incl. extra/updated area)</text><text x="40" y="912" font-size="11" fill="#555">Gray = not living space: garage 180 sf, rear porch 112 sf, wood deck (~559 sf per county, drawn approx.).</text></svg>
